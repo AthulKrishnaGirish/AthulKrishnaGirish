@@ -22,7 +22,9 @@
 <a href="mailto:athul.girish2255@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
+<a href="https://athulkrishnagirish-portfolio.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0F2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website"/>
+</a>
 <br/><br/>
 
 
